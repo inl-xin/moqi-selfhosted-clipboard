@@ -1,0 +1,11 @@
+name = "moqi-clip"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "moqi-clip"
+database_id = "<your-database-id>"
+
+# Optional: bind your own subdomain
+# routes = [{ pattern = "clip.example.com", custom_domain = true }]
